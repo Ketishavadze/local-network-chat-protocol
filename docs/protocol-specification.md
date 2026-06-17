@@ -111,7 +111,7 @@ TCP does not preserve message boundaries. Therefore, the implementation reads on
 Transport: UDP broadcast.
 
 ```text
-DISCOVER|{"expires_at":1781503200000,"recipient":"nini","request_id":"550e8400-e29b-41d4-a716-446655440000","tcp_port":50000,"version":"LDCP/1.0"}
+DISCOVER|{"expires_at":1781503200000,"recipient":"keti","request_id":"550e8400-e29b-41d4-a716-446655440000","tcp_port":50000,"version":"LDCP/1.0"}
 ```
 
 | Field | Type | Description |
@@ -129,7 +129,7 @@ The Initiator IP address is not placed in the JSON. The Recipient obtains it fro
 The Recipient sends this as the first TCP message.
 
 ```text
-HANDSHAKE|{"nickname":"nini","request_id":"550e8400-e29b-41d4-a716-446655440000","version":"LDCP/1.0"}
+HANDSHAKE|{"nickname":"keti","request_id":"550e8400-e29b-41d4-a716-446655440000","version":"LDCP/1.0"}
 ```
 
 | Field | Type | Description |
